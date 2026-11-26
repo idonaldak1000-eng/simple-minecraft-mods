@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "starterkit",
+  "version": "${version}",
+  "name": "starter-kit",
+  "description": "Gives every player a small kit of tools and food the first time they join.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.starterkit.StarterKit"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

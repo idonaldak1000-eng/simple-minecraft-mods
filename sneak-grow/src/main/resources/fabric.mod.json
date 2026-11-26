@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "sneakgrow",
+  "version": "${version}",
+  "name": "sneak-grow",
+  "description": "Crouch near crops and saplings to make them grow faster.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.sneakgrow.SneakGrow"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
